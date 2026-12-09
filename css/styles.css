@@ -459,15 +459,23 @@ section[id] {
   }
 
   .nav-toggle {
+    display: none;
+  }
+
+  .js .nav-toggle {
     display: block;
   }
 
   .site-nav {
-    display: none;
+    display: block;
     width: 100%;
   }
 
-  .site-nav.is-open {
+  .js .site-nav {
+    display: none;
+  }
+
+  .js .site-nav.is-open {
     display: block;
   }
 

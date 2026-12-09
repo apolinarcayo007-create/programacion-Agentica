@@ -2,6 +2,9 @@
 (function () {
   "use strict";
 
+  // Indica que JavaScript está activo; sin él, el menú móvil queda visible
+  document.documentElement.classList.replace("no-js", "js");
+
   document.addEventListener("DOMContentLoaded", function () {
     const botonMenu = document.querySelector(".nav-toggle");
     const menu = document.getElementById("menu-principal");
