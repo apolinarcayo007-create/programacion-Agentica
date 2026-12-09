@@ -48,7 +48,7 @@ formación, proyectos y contacto.
 ## Despliegue
 Publicar en GitHub Pages desde la rama `main`.
 URL pública: https://apolinarcayo007-create.github.io/programacion-Agentica/
-Verificar que las 3 vistas carguen y que los enlaces funcionen.
+Verificar que los enlaces funcionen.
 
 ## referencia
 - direccion: chuquisaca-bolivia
