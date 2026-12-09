@@ -217,7 +217,39 @@ section[id] {
 }
 
 .hero-inner {
-  max-width: 780px;
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.hero-contenido {
+  min-width: 0;
+  max-width: 640px;
+}
+
+.hero-foto {
+  justify-self: start;
+  margin: 0;
+}
+
+.hero-foto img {
+  display: block;
+  width: min(250px, 55vw);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 3px solid var(--acento);
+  border-radius: 50%;
+  box-shadow: 0 0 0 8px rgba(125, 211, 252, 0.08);
+}
+
+@media (min-width: 900px) {
+  .hero-inner {
+    grid-template-columns: minmax(0, 1.5fr) minmax(240px, 0.7fr);
+  }
+
+  .hero-foto {
+    justify-self: end;
+  }
 }
 
 .etiqueta {
