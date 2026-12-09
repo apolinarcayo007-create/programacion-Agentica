@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://apolinarcayo007-create.github.io/programacion-Agentica/sitemap.xml

@@ -19,6 +19,8 @@ Portafolio personal de un estudiante de primer año del ITEC, hecho con HTML5, C
 ├── index.html                        # Vista 1: inicio, sobre mí, habilidades y formación
 ├── proyectos.html                    # Vista 2: proyectos
 ├── contacto.html                     # Vista 3: contacto
+├── robots.txt                        # Reglas para buscadores
+├── sitemap.xml                       # Mapa con las tres vistas
 ├── css/styles.css                    # Único archivo de estilos
 ├── js/main.js                        # Menú móvil, enlace activo y año del footer
 ├── img/                              # Carpeta para imágenes propias
