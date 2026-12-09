@@ -19,9 +19,17 @@ formación, proyectos y contacto.
 ├── index.html        # Vista 1: Inicio, Sobre mí, Habilidades y Formación
 ├── proyectos.html    # Vista 2: Proyectos
 ├── contacto.html     # Vista 3: Contacto
+├── 404.html          # Página de error personalizada
+├── robots.txt
+├── sitemap.xml
 ├── css/styles.css
 ├── js/main.js
-└── img/
+├── img/
+│   └── favicon.svg
+└── .opencode/
+    └── skills/
+        └── revision-accesibilidad/
+            └── SKILL.md
 ```
 
 ## Convenciones
