@@ -62,16 +62,86 @@
           <article class="contacto-item">
             <h3>Correo electrónico</h3>
             <p><a href="mailto:apolinarcayo@gmail.com">apolinarcayo@gmail.com</a></p>
+            <button class="boton-copiar" type="button" data-copiar="apolinarcayo@gmail.com">
+              Copiar correo
+            </button>
           </article>
           <article class="contacto-item">
             <h3>Celular</h3>
             <p><a href="tel:+59173468281">73468281</a></p>
+            <button class="boton-copiar" type="button" data-copiar="73468281">
+              Copiar número
+            </button>
           </article>
           <article class="contacto-item">
             <h3>Ubicación</h3>
             <p>Chuquisaca, Bolivia</p>
           </article>
         </div>
+        <p class="copiado-estado" id="copiado-estado" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- Formulario: prepara el mensaje en la aplicación de correo del visitante -->
+    <section class="seccion seccion-alternada" aria-labelledby="titulo-formulario">
+      <div class="contenedor formulario-contenedor">
+        <h2 id="titulo-formulario">Envíame un mensaje</h2>
+        <p class="intro">
+          Completa los campos y el botón abrirá tu aplicación de correo con el mensaje
+          listo para enviar. Así no guardo datos personales en el sitio.
+        </p>
+
+        <form
+          class="formulario-contacto"
+          id="formulario-contacto"
+          action="mailto:apolinarcayo@gmail.com"
+          method="post"
+          enctype="text/plain"
+          novalidate
+        >
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input
+              id="nombre"
+              name="nombre"
+              type="text"
+              autocomplete="name"
+              minlength="2"
+              required
+              aria-describedby="error-nombre"
+            />
+            <p class="error-campo" id="error-nombre" aria-live="polite"></p>
+          </div>
+
+          <div class="campo">
+            <label for="correo">Correo electrónico</label>
+            <input
+              id="correo"
+              name="correo"
+              type="email"
+              autocomplete="email"
+              required
+              aria-describedby="error-correo"
+            />
+            <p class="error-campo" id="error-correo" aria-live="polite"></p>
+          </div>
+
+          <div class="campo">
+            <label for="mensaje">Mensaje</label>
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              rows="5"
+              minlength="10"
+              required
+              aria-describedby="error-mensaje"
+            ></textarea>
+            <p class="error-campo" id="error-mensaje" aria-live="polite"></p>
+          </div>
+
+          <button class="boton boton-principal" type="submit">Preparar correo</button>
+          <p class="formulario-estado" id="formulario-estado" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
   </main>

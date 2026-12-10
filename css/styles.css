@@ -15,6 +15,11 @@
   --sombra: 0 18px 40px rgba(0, 0, 0, 0.25);
 }
 
+/* Utilidad: los elementos con hidden no se muestran */
+[hidden] {
+  display: none !important;
+}
+
 /* Reinicio básico */
 *,
 *::before,
@@ -249,8 +254,10 @@ section[id] {
   padding: 0.75rem 1.3rem;
   border: 1px solid transparent;
   border-radius: 10px;
+  font: inherit;
   font-weight: 700;
   text-decoration: none;
+  cursor: pointer;
 }
 
 .boton-principal {
@@ -400,6 +407,63 @@ section[id] {
   font-weight: 700;
 }
 
+/* Filtros de proyectos */
+.proyectos-encabezado {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+}
+
+.filtro-ayuda {
+  margin: 0;
+  color: var(--texto-suave);
+}
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 0.75rem;
+}
+
+.filtro {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--borde);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--texto-suave);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filtro:hover {
+  background: var(--surface-2);
+  color: var(--texto);
+}
+
+.filtro.is-active {
+  border-color: var(--acento);
+  background: var(--acento);
+  color: #0b1220;
+}
+
+.filtro-estado {
+  margin-bottom: 1rem;
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+}
+
+.sin-resultados {
+  margin-top: 1rem;
+  padding: 1rem 1.2rem;
+  border: 1px dashed var(--borde);
+  border-radius: 12px;
+  color: var(--texto-suave);
+}
+
 /* Contacto */
 .contacto {
   padding: clamp(2.5rem, 6vw, 4rem) 0;
@@ -431,6 +495,91 @@ section[id] {
 
 .contacto-item a {
   font-weight: 700;
+}
+
+.boton-copiar {
+  margin-top: 1rem;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background: var(--surface-2);
+  color: var(--texto);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.boton-copiar:hover {
+  border-color: var(--acento);
+  color: var(--acento);
+}
+
+.copiado-estado {
+  min-height: 1.5em;
+  margin: 0.75rem 0 0;
+  color: var(--acento);
+  font-size: 0.9rem;
+}
+
+/* Formulario de contacto */
+.formulario-contenedor {
+  max-width: 720px;
+}
+
+.formulario-contacto {
+  display: grid;
+  gap: 1.1rem;
+  margin-top: 1.8rem;
+}
+
+.campo {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.campo label {
+  font-weight: 700;
+}
+
+.campo input,
+.campo textarea {
+  width: 100%;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--texto);
+  font: inherit;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+  border-color: var(--acento);
+  outline: none;
+}
+
+.campo input[aria-invalid="true"],
+.campo textarea[aria-invalid="true"] {
+  border-color: #f87171;
+}
+
+.error-campo {
+  min-height: 1.2em;
+  margin: 0;
+  color: #fca5a5;
+  font-size: 0.88rem;
+}
+
+.formulario-contacto .boton {
+  justify-self: start;
+}
+
+.formulario-estado {
+  min-height: 1.5em;
+  margin: 0;
+  color: var(--acento);
+  font-size: 0.92rem;
 }
 
 /* Pie de página */

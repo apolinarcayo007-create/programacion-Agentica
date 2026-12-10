@@ -57,9 +57,30 @@
 
     <section class="proyectos" aria-labelledby="titulo-trabajos">
       <div class="contenedor">
-        <h2 id="titulo-trabajos">Trabajos académicos</h2>
-        <div class="proyecto-grid">
-          <article class="proyecto-card">
+        <div class="proyectos-encabezado">
+          <h2 id="titulo-trabajos">Trabajos académicos</h2>
+          <p id="filtro-ayuda" class="filtro-ayuda">Filtra los trabajos por su estado:</p>
+        </div>
+
+        <!-- Filtros: sin JavaScript se muestran todos los trabajos -->
+        <div class="filtros" role="group" aria-labelledby="filtro-ayuda" hidden>
+          <button class="filtro is-active" type="button" data-filtro="todos" aria-pressed="true">
+            Todos
+          </button>
+          <button class="filtro" type="button" data-filtro="en-curso" aria-pressed="false">
+            En curso
+          </button>
+          <button class="filtro" type="button" data-filtro="proximamente" aria-pressed="false">
+            Próximamente
+          </button>
+        </div>
+
+        <p class="filtro-estado" id="filtro-estado" role="status" aria-live="polite" hidden>
+          Mostrando 2 de 2 trabajos.
+        </p>
+
+        <div class="proyecto-grid" id="lista-proyectos">
+          <article class="proyecto-card" data-estado="en-curso">
             <span class="etiqueta-estado">En curso</span>
             <h3>Trabajo de clase del ITEC</h3>
             <p>
@@ -67,7 +88,7 @@
               Los voy a ir documentando aquí con su información real.
             </p>
           </article>
-          <article class="proyecto-card">
+          <article class="proyecto-card" data-estado="proximamente">
             <span class="etiqueta-estado">Próximamente</span>
             <h3>Más trabajos por publicar</h3>
             <p>
@@ -76,6 +97,10 @@
             </p>
           </article>
         </div>
+
+        <p class="sin-resultados" id="sin-resultados" hidden>
+          No hay trabajos con este estado por ahora. Prueba con otro filtro.
+        </p>
       </div>
     </section>
   </main>
