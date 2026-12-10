@@ -15,7 +15,8 @@ Al crear o cambiar cualquier vista, estilos o script del portafolio; antes de ca
 4. Revisa en vista móvil (unos 360 px) y en escritorio (unos 1280 px): nada se corta ni obliga a deslizar de lado.
 5. Explica cada problema encontrado con palabras sencillas, como para un aprendiz.
 6. Corrige los problemas, vuelve a revisar y haz un commit descriptivo en español.
-7. Antes del deploy confirma que Pages publica desde `main` y comprueba las tres URLs públicas.
+7. Registra en `docs/EVIDENCIAS.md` qué se probó y qué herramienta se usó.
+8. Antes del deploy confirma que Pages publica desde `main` y comprueba las tres URLs públicas.
 
 ## Lista de verificación
 ### Estructura y accesibilidad
@@ -28,6 +29,14 @@ Al crear o cambiar cualquier vista, estilos o script del portafolio; antes de ca
 - Enlace activo marcado con `aria-current="page"`.
 - Contraste suficiente: texto claro sobre fondo oscuro; tamaños de letra legibles.
 - Si hay animaciones, respetar `prefers-reduced-motion`.
+- Regiones que cambian en vivo anunciadas con `aria-live` o `role="status"`.
+
+### Interactividad
+- Los filtros de proyectos actualizan `aria-pressed`, el contador y el estado vacío.
+- El formulario asocia cada error a su campo con `aria-describedby` y `aria-invalid`.
+- Los botones de copiado confirman el resultado y tienen respaldo si Clipboard falla.
+- Toda la interacción funciona sin JavaScript o degrada de forma comprensible.
+- No se usa `innerHTML` con datos del usuario.
 
 ### Diseño y código
 - Menú de navegación igual en las tres páginas, con los mismos destinos.
