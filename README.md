@@ -44,7 +44,9 @@ Interactividad implementada con JavaScript nativo:
 ├── css/styles.css                    # Único archivo de estilos
 ├── js/main.js                        # Toda la interacción
 ├── img/                              # Favicon y recursos propios
-├── docs/EVIDENCIAS.md                # Evidencia de MCP, skill, pruebas y deploy
+├── docs/
+│   ├── EVIDENCIAS.md                 # Evidencia de MCP, skill, pruebas y deploy
+│   └── capturas/                     # Capturas a 1280 px y 360 px
 └── .opencode/skills/portafolio-web/SKILL.md
 ```
 
@@ -83,6 +85,13 @@ También queda configurado **Playwright MCP** para revisiones visuales en viewpo
 - Uso: revisar accesibilidad, responsive, contenido real y despliegue antes de cada commit
   y antes de publicar.
 - Evidencia: checklist aplicada y registrada en `docs/EVIDENCIAS.md`.
+
+## Calidad verificada
+
+- **17/17 comprobaciones** en Chrome headless a 1280 px y 360 px: filtros, validación del
+  formulario, copiado, menú móvil, foco y ausencia de desbordamiento horizontal.
+- **0 mensajes** en el validador W3C Nu para las cuatro páginas publicadas.
+- Capturas y detalle en [`docs/EVIDENCIAS.md`](docs/EVIDENCIAS.md).
 
 ## Cómo ejecutarlo en local
 

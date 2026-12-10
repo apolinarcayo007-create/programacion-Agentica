@@ -81,13 +81,36 @@ Con esa base se aplicaron estas mejoras reales en el portafolio:
 - El enlace de salto y el foco por teclado funcionan en las tres vistas.
 - La página 404 se muestra para rutas inexistentes del sitio.
 
+### Validación automática con Chrome headless (CDP)
+
+- **Fecha:** 2026-12-09.
+- **Método:** Chrome headless controlado por el protocolo CDP, sin agregar dependencias
+  al proyecto.
+- **Resultado:** **17/17 comprobaciones correctas**, sin errores de consola.
+- Comprobado:
+  - Un solo `<h1>` y navegación con enlace de salto en Inicio.
+  - Filtros: contador 2/2, "Próximamente" 1/2, "En curso" 1/2 y `aria-pressed` correcto.
+  - Formulario vacío: los tres campos se marcan y el foco va al primero.
+  - Correo inválido: `aria-invalid="true"` y mensaje de error en español.
+  - Formulario válido y dos botones de copiado presentes.
+  - Sin desbordamiento horizontal a 1280 px ni a 360 px en las tres vistas.
+  - Menú móvil abre y cierra con Escape.
+- **Capturas:** [`docs/capturas/inicio-1280.png`](capturas/inicio-1280.png) y
+  [`docs/capturas/inicio-360.png`](capturas/inicio-360.png).
+
+### Validación del HTML publicado
+
+- Validador W3C Nu: **0 mensajes** en `index.html`, `proyectos.html`, `contacto.html` y
+  `404.html`.
+- Enlace de comprobación: https://validator.w3.org/nu/
+
 ## 4. Despliegue
 
 - Plataforma: GitHub Pages.
 - Rama: `main`, carpeta `/` (raíz).
 - URL: https://apolinarcayo007-create.github.io/programacion-Agentica/
-- Estado: publicado y verificado (ver fecha de la última comprobación en el historial de
-  commits).
+- Estado: **publicado y verificado el 2026-12-09**.
+- Las tres vistas responden con los cambios y la validación W3C no reporta mensajes.
 
 ## 5. Commits progresivos
 
